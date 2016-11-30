@@ -1,3 +1,4 @@
+```
 // to dot notation
 // from dot notation
 // array_first from laravel
@@ -21,3 +22,4 @@
 // array multisort
 // to ascii? https://github.com/laravel/framework/blob/5.3/src/Illuminate/Support/Str.php#L38
 // db pdo lib
+```
